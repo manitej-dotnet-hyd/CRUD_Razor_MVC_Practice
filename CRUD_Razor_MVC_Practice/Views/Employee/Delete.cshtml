@@ -1,0 +1,6 @@
+﻿@model Employee
+<form asp-action="Delete" method="post">
+<p>Are you sure want to delete @Model.Name<span>?</span></p>
+<button type="submit">Yes</button>
+<a asp-action="Index">Cancel</a>
+</form>

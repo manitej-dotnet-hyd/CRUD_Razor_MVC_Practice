@@ -1,0 +1,14 @@
+﻿@model Employee
+
+<form asp-action="Edit">
+Name: <input asp-for="Name">
+
+Department:
+<input asp-for="Department">
+
+Salary:
+<input asp-for="Salary">
+
+<input type="submit" />
+</form>
+<a asp-action="Index">Back</a>
